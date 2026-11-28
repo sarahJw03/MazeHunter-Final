@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1e7a76ed115b3c4b83a440948f6c464, type: 3}
+  m_Name: SoundLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::MazeHunter.SoundLibrary
+  music: {fileID: 8300000, guid: f603d25d0e8ca1749a651dcbafeaec47, type: 3}
+  sounds:
+  - id: 1
+    clip: {fileID: 8300000, guid: 851aa6ad3345ab644b8b7c79ae855b52, type: 3}
+    volume: 0.6
+  - id: 2
+    clip: {fileID: 8300000, guid: a23acc2174669354e84db545553f17e8, type: 3}
+    volume: 0.8
+  - id: 3
+    clip: {fileID: 8300000, guid: 3e19cfb4df624f247b45af8179fb42c7, type: 3}
+    volume: 0.9
+  - id: 4
+    clip: {fileID: 8300000, guid: c6642f33727ab2c4196198bc49cbb5b8, type: 3}
+    volume: 0.9
+  - id: 5
+    clip: {fileID: 8300000, guid: 8a8d1ceaf5b9c1f4cbf2d21e310a13c7, type: 3}
+    volume: 0.8
+  - id: 6
+    clip: {fileID: 8300000, guid: 912a820c7813030428b731a9ee71dde9, type: 3}
+    volume: 0.7
+  - id: 7
+    clip: {fileID: 8300000, guid: 437589318bda27d42b1f8baa9617b8db, type: 3}
+    volume: 0.8
+  - id: 8
+    clip: {fileID: 8300000, guid: 46e8b81fa8589794bacac6f07fc18e56, type: 3}
+    volume: 0.7
+  - id: 9
+    clip: {fileID: 8300000, guid: 3737363ba6715794697754d476932c63, type: 3}
+    volume: 0.7
+  - id: 10
+    clip: {fileID: 8300000, guid: 273ea0d59de896c44bf6ad298dd5fd25, type: 3}
+    volume: 0.6
+  - id: 11
+    clip: {fileID: 8300000, guid: e1a4dd4853428f94cae5dd60566d249f, type: 3}
+    volume: 0.6
+  - id: 12
+    clip: {fileID: 8300000, guid: 879b324f7d14fd24183fbf066d31f2bb, type: 3}
+    volume: 0.35
+  - id: 13
+    clip: {fileID: 8300000, guid: f7995e6c40a93cd4ca7873865e47a7e5, type: 3}
+    volume: 0.9
+  - id: 14
+    clip: {fileID: 8300000, guid: c2578847f03d7364eb0f1e44d7e04706, type: 3}
+    volume: 0.9
+  - id: 15
+    clip: {fileID: 8300000, guid: 996cc3be40508fc4d832ab29019c5c77, type: 3}
+    volume: 0.9
